@@ -53,7 +53,7 @@ if (loginForm) {
 
             alert("Login successful! Welcome to Campus Connect.");
 
-           window.location.href = "dashboard.html";
+          window.location.href = "dashboard.html";
 
         } catch (error) {
             alert("Login failed: " + error.message);
