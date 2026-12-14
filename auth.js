@@ -53,7 +53,11 @@ if (loginForm) {
 
             alert("Login successful! Welcome to Campus Connect.");
 
-          window.location.href = "dashboard.html";
+        if (email.toLowerCase() === "moulyacrscrs@gmail.com") {
+    window.location.href = "admin.html";
+} else {
+    window.location.href = "dashboard.html";
+}
 
         } catch (error) {
             alert("Login failed: " + error.message);
